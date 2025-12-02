@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhani Consultancy</title>
+    <link rel="icon" type="image/png" href="images/logo2.png">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <!-- Topbar -->
+    <div class="topbar px-3 py-2">
+      <div class="container-fluid">
+        <div class="row align-items-center gy-2">
+          <div
+            class="col-12 col-md-6 d-flex justify-content-center justify-content-md-start">
+            <div class="social-icons d-flex gap-3">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/suhani_consultancy?igsh=MXgzM2F4Z3B0djdtcw=="><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/suhani-consultancy-088532383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 text-center text-md-end">
+            <div
+              class="contact-info d-flex flex-column flex-sm-row align-items-center justify-content-center justify-content-md-end gap-3">
+              <span><i
+                  class="fas fa-envelope me-2"></i>suhaniconsultancy@gmail.com</span>
+              <span><i class="fas fa-phone-alt me-2"></i>+91 9327438334</span>
+              <span><i class="fas fa-phone-alt me-2"></i>+123-456-7890</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center me-auto" href="#">
+          <img src="images/logo2.png" alt="Logo" width="55"
+            class="me-2 img-fluid">
+          <span class="brand-text">SUHANI CONSULTANCY</span>
+        </a>
+        <button class="navbar-toggler text-white" type="button"
+          data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end"
+          id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link"
+                href="index.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">ABOUT
+                US</a></li>
+             <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+            <li class="nav-item"><a class="nav-link" href="currentOpening.html">CURRENT
+                OPENING</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="industries.html">INDUSTRIES</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT
+                US</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- carouserl -->
+    <div id="jobCarousel" class="carousel slide" data-bs-ride="carousel"
+      data-bs-interval="3000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-0 h-100 align-items-center">
+            <div class="col-md-6 d-flex align-items-center">
+              <div class="carousel-caption text-start custom-caption">
+                <h1>100% Free Jobs for Job Seekers</h1>
+                <p>We connect job seekers with verified opportunities.</p>
+                <a href="contact.html" class="btn btn-custom">CONTACT US →</a>
+              </div>
+            </div>
+            <div class="col-md-6 d-flex justify-content-center">
+              <img src="images/slide1.jpg" alt="Jobs for Job Seekers"
+                class="carousel-img">
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-0 h-100 align-items-center">
+            <div class="col-md-6 d-flex align-items-center">
+              <div class="carousel-caption text-start custom-caption">
+                <h1>Get Hired for Your Dream Job Today</h1>
+                <p>We specialize in connecting top professionals with the right
+                  companies.</p>
+                <a href="contact.html" class="btn btn-custom">CONTACT US →</a>
+              </div>
+            </div>
+            <div class="col-md-6 d-flex justify-content-center">
+              <img src="images/slide2.jpg" alt="Dream Job" class="carousel-img">
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-0 h-100 align-items-center">
+            <div class="col-md-6 d-flex align-items-center">
+              <div class="carousel-caption text-start custom-caption">
+                <h1>Find & Hire Top Talent for Any Job</h1>
+                <p>We specialize in matching the right candidates with specific
+                  company requirements.</p>
+                <a href="contact.html" class="btn btn-custom">CONTACT US →</a>
+              </div>
+            </div>
+            <div class="col-md-6 d-flex justify-content-center">
+              <img src="images/slide3.jpg" alt="Hire Talent"
+                class="carousel-img">
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button"
+        data-bs-target="#jobCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button"
+        data-bs-target="#jobCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- Job/staff -->
+    <div class="container my-2">
+      <div class="row text-center g-4">
+        <div class="col-md-6">
+          <div class="job-card" data-bs-toggle="modal"
+            data-bs-target="#resumeModal">
+            <img src="images/job.jpg" class="img-fluid rounded shadow"
+              alt="Looking for Job">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="job-card" data-bs-toggle="modal"
+            data-bs-target="#requirementModal">
+            <img src="images/staff.jpg" class="img-fluid rounded shadow"
+              alt="Post Your Requirements">
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Resume Modal -->
+    <div class="modal fade" id="resumeModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <div class="modal-header border-0">
+            <h5 class="modal-title">Post Your Resume</h5>
+            <button type="button" class="btn-close"
+              data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <p>If you are a job seeker, post your resume by filling in the
+              details below…</p>
+            <form>
+              <input type="text" class="form-control mb-2"
+                placeholder="Full name*" required>
+              <input type="text" class="form-control mb-2"
+                placeholder="Mobile number*" required>
+              <input type="text" class="form-control mb-2"
+                placeholder="Designation*" required>
+              <input type="text" class="form-control mb-2"
+                placeholder="Current location*" required>
+              <input type="text" class="form-control mb-2"
+                placeholder="Current salary">
+              <input type="text" class="form-control mb-2"
+                placeholder="Total Experience">
+              <textarea class="form-control mb-2"
+                placeholder="Comments"></textarea>
+              <input type="file" class="form-control mb-3">
+              <button type="submit" class="btn btn-danger w-100">Apply Now
+                Here</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Requirement Modal -->
+    <div class="modal fade" id="requirementModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <div class="modal-header border-0">
+            <h5 class="modal-title">Post Your Requirements</h5>
+            <button type="button" class="btn-close"
+              data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <p>If you are looking to hire candidates, kindly post your
+              requirements here.</p>
+            <form>
+              <input type="text" class="form-control mb-2"
+                placeholder="Company name*" required>
+              <input type="email" class="form-control mb-2"
+                placeholder="Email id*" required>
+              <input type="text" class="form-control mb-2"
+                placeholder="Contact Person name & designation*" required>
+              <input type="text" class="form-control mb-2"
+                placeholder="Contact number*" required>
+              <textarea class="form-control mb-2"
+                placeholder="Requirements"></textarea>
+              <input type="file" class="form-control mb-3">
+              <button type="submit" class="btn btn-danger w-100">Submit
+                Requirement</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Placement Agency Section -->
+    <section class="agency-section mt-4 py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center mb-4 mb-md-0">
+            <img src="images/Placement.png" alt="Briefcase"
+              class="img-fluid mb-3 briefcase-img">
+          </div>
+          <div class="col-md-6">
+            <h2 class="section-title">About Our Placement <span
+                class="highlight">Agency</span></h2>
+            <p class="lead">Suhani Consultancy Placement Services is a Reliable
+              & Cost
+              Efficient Placement Services in Delhi, Noida, Ghaziabad</p>
+            <p>Suhani Consultancy Placement Services is one of the leading
+              Employment
+              Agencies and placement agencies in Delhi. We provide the following
+              services:</p>
+            <div class="row">
+              <div class="col-6">
+                <ul class="list-unstyled">
+                  <li>✔ IT & Non-IT Recruitment</li>
+                  <li>✔ Manpower Outsourcing</li>
+                  <li>✔ HR Consulting Services</li>
+                </ul>
+              </div>
+              <div class="col-6">
+                <ul class="list-unstyled">
+                  <li>✔ Talent Acquisition</li>
+                  <li>✔ Permanent Staffing</li>
+                  <li>✔ Temporary Staffing</li>
+                </ul>
+              </div>
+            </div>
+            <a href="about.html" class="btn btn-dark mt-3">ABOUT US</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who we are -->
+    <section class="placement-info-section py-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <h2 class="section-title">Who We Are</h2>
+            <p class="intro-text">Suhani Consultancy Placement Services provides
+              reliable
+              and efficient <span class="highlight">placement services</span>
+              all Delhi, Noida, and Ghaziabad. We connect top talent with
+              leading companies and offer customized recruitment solutions
+              tailored to your needs.</p>
+            <p>As a trusted <span class="highlight">recruitment agency</span>,
+              we deliver quality manpower and HR consultancy, helping businesses
+              and candidates alike achieve their goals with confidence.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <h3 class="section-subtitle">Industries We Serve</h3>
+            <p>We cater to a broad range of industries including:</p>
+            <ul class="industry-list">
+              <li>IT & Software Development</li>
+              <li>Banking & Financial Services</li>
+              <li>Engineering & Construction</li>
+              <li>Manufacturing & Industrial Production</li>
+              <li>Education & Training</li>
+              <li>BPO & Call Center Operations</li>
+              <li>Automobile, Telecom & Networking</li>
+              <li>Healthcare, Advertising & Media</li>
+              <li>Architecture, Interiors, FMCG & Retail</li>
+              <li>Insurance, Logistics, Jewelry, and Oil & Gas</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <h3 class="section-subtitle">Best Placement Consultancy</h3>
+            <p>Whether you’re seeking IT recruitment in Noida or a reliable
+              consultancy in Ghaziabad, we’ve got you covered. Our expert team
+              provides full-cycle hiring solutions with a people-first
+              approach.</p>
+            <p>Recognized for top-tier <span class="highlight">placement
+                services</span>, we aim to be the bridge between talent and
+              opportunity across diverse domains.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <h3 class="section-subtitle">Why Choose Us?</h3>
+            <p>We stand among the top agencies offering trusted recruitment
+              support in Noida,All Delhi, and Ghaziabad. Our core strengths include
+              industry expertise, quick turnaround, and a passion for connecting
+              people with purpose.</p>
+            <p
+              class="highlighted-quote">"Placement isn't just about jobs — it's about people, growth, and potential."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How we support -->
+    <section class="services-section">
+      <div class="container">
+        <h2 class="section-title text-center mb-3">
+          How We Support Your <span class="highlight-text">Success</span> with
+          the Services We Offer
+        </h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card custom-card h-100 text-light">
+              <div class="card-body text-center">
+                <div class="icon-circle mb-3">
+                  <i class="fas fa-user-graduate"></i>
+                </div>
+                <h5 class="card-title highlight-text">Placement Services</h5>
+                <p class="card-text small">
+                  Top placement company in NCR/Mumbai connecting businesses with
+                  unmatched talent and solutions.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card custom-card h-100 text-light">
+              <div class="card-body text-center">
+                <div class="icon-circle mb-3">
+                  <i class="fas fa-users-cog"></i>
+                </div>
+                <h5 class="card-title highlight-text">Manpower Recruitment</h5>
+                <p class="card-text small">
+                  We provide best-suited candidates to help your business grow
+                  with the right talent.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card custom-card h-100 text-light">
+              <div class="card-body text-center">
+                <div class="icon-circle mb-3">
+                  <i class="fas fa-lightbulb"></i>
+                </div>
+                <h5 class="card-title highlight-text">Talent Acquisition</h5>
+                <p class="card-text small">
+                  Build your dream team with top candidates and tailored
+                  recruitment strategies.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card custom-card h-100 text-light">
+              <div class="card-body text-center">
+                <div class="icon-circle mb-3">
+                  <i class="fas fa-hourglass-half"></i>
+                </div>
+                <h5 class="card-title highlight-text">Career Consulting</h5>
+                <p class="card-text small">
+                  Expert guidance for informed career decisions. We support your
+                  journey to success.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages Of Working With US -->
+    <section class="advantages-section py-2 mt-3">
+      <div class="container">
+        <div
+          class="d-flex flex-wrap align-items-center justify-content-between">
+          <div class="text-content pe-lg-5" style="flex: 1 1 500px;">
+            <p class="subheading">Why Choose Suhani Consultancy Placement Services</p>
+            <h2 class="mb-4">Advantages Of Working<br />
+              With <span class="highlight">US</span>
+            </h2>
+            <p class="description mb-4">
+              We deliver tailored recruitment solutions to meet your unique
+              business needs. Our experienced team connects you with top talent
+              efficiently and cost-effectively.
+            </p>
+            <div class="list-columns d-flex gap-4 flex-wrap">
+              <ul class="list-column">
+                <li><span class="list-icon">✔</span>Client-focused approach</li>
+                <li><span class="list-icon">✔</span>Time and cost
+                  efficiency</li>
+                <li><span class="list-icon">✔</span>Expert headhunters</li>
+              </ul>
+              <ul class="list-column mb-0">
+                <li><span class="list-icon">✔</span>Recruitment Solution</li>
+                <li><span class="list-icon">✔</span>Access to top talent</li>
+                <li><span class="list-icon">✔</span>Ongoing support</li>
+              </ul>
+            </div>
+          </div>
+          <div class="img-wrapper mt-md-0" style="flex: 0 1 300px;">
+            <img
+              src="images/advantage.png" alt="image" class="img-fluid rounded-circle shadow" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section text-white mt-3">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <img src="images/logo.png" alt="Logo"
+              class="mb-3 footer-logo img-fluid">
+            <p class="footer-about">Founded in 2025 by Shivani Singh and Aarju
+              Singh, Suhani Consultancy is dedicated to providing
+              top-tier
+              recruitment and staffing solutions. With industry
+              expertise and a
+              commitment to excellence, we help businesses find the
+              right talent
+              across various sectors.</p>
+          </div>
+          <div class="col-6 col-md-2">
+            <h5 class="footer-heading">Links</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="currentOpening.html">Current Opening</a></li>
+              <li><a href="industries.html">Industries</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3">
+            <h5 class="footer-heading">Services</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#">HR Consultancy</a></li>
+              <li><a href="#">Recruitment</a></li>
+              <li><a href="#">Manpower Solutions</a></li>
+              <li><a href="#">Training & Development</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-3">
+            <h5 class="footer-heading">Connect with Us</h5>
+            <p><i class="fas fa-phone me-2"></i>+91 9327438334</p>
+            <p><i class="fas fa-phone me-2"></i>+123-456-7890</p>
+            <p><i
+                class="fas fa-envelope me-2"></i>suhaniconsultancy@gmail.com</p>
+            <div class="social-icons mt-3 d-flex gap-3">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/suhani_consultancy?igsh=MXgzM2F4Z3B0djdtcw=="><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/suhani-consultancy-088532383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-center mt-4">
+        <p class="mb-0">&copy; 2025 Suhani Consultancy | All Rights
+          Reserved |
+          Designed by <b>Eucoders Technologies Pvt. Ltd.</b></p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".custom-navbar");
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>

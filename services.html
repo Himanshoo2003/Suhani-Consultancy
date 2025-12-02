@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhani Consultancy</title>
+    <link rel="icon" type="image/png" href="images/logo2.png">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="css/services.css">
+  </head>
+  <body>
+
+    <!-- Topbar -->
+    <div class="topbar px-3 py-2">
+      <div class="container-fluid">
+        <div class="row align-items-center gy-2">
+          <div
+            class="col-12 col-md-6 d-flex justify-content-center justify-content-md-start">
+            <div class="social-icons d-flex gap-3">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/suhani_consultancy?igsh=MXgzM2F4Z3B0djdtcw=="><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/suhani-consultancy-088532383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 text-center text-md-end">
+            <div
+              class="contact-info d-flex flex-column flex-sm-row align-items-center justify-content-center justify-content-md-end gap-3">
+              <span><i
+                  class="fas fa-envelope me-2"></i>suhaniconsultancy@gmail.com</span>
+              <span><i class="fas fa-phone-alt me-2"></i>+91 9327438334</span>
+              <span><i class="fas fa-phone-alt me-2"></i>+123-456-7890</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center me-auto" href="#">
+          <img src="images/logo2.png" alt="Logo" width="55"
+            class="me-2 img-fluid">
+          <span class="brand-text">SUHANI CONSULTANCY</span>
+        </a>
+        <button class="navbar-toggler text-white" type="button"
+          data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end"
+          id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link"
+                href="index.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">ABOUT
+                US</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+            <li class="nav-item"><a class="nav-link" href="currentOpening.html">CURRENT
+                OPENING</a></li>
+            <li class="nav-item"><a class="nav-link" href="industries.html">INDUSTRIES</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT
+                US</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white text-center">
+      <div class="container">
+        <h1
+          class="display-5 fw-bold animate__animated animate__fadeInDown">Our
+          Services</h1>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <div class="container">
+      <div class="services-list">
+        <button onclick="scrollToService('service1')">Recruitment Planning
+          Phase</button>
+        <button onclick="scrollToService('service2')">Strategy Planning</button>
+        <button onclick="scrollToService('service3')">Searching</button>
+        <button onclick="scrollToService('service4')">Screening</button>
+        <button onclick="scrollToService('service5')">Interviewing and
+          Selection</button>
+        <button onclick="scrollToService('service6')">Job Offering and
+          Onboarding Phase</button>
+        <button onclick="scrollToService('service7')">Evaluation Phase</button>
+      </div>
+      <div class="services-details">
+        <div id="service1" class="service-item">
+          <h2>Recruitment Planning Phase</h2>
+          <p>We begin by identifying your hiring needs, creating a detailed job
+            description, and defining the ideal candidate profile. This ensures
+            that every step of the recruitment process aligns with your
+            organizational goals and specific role requirements.</p>
+          <p>Our team collaborates with department heads to assess workforce
+            gaps and forecast future hiring needs. We also establish key
+            performance indicators (KPIs) for successful recruitment to
+            streamline the process.</p>
+        </div>
+        <div id="service2" class="service-item">
+          <h2>Strategy Planning</h2>
+          <p>We devise a tailored recruitment strategy to attract the most
+            qualified candidates, aligning with your organizational needs. This
+            includes selecting the right sourcing channels, branding the job
+            postings, and designing the candidate engagement plan.</p>
+          <p>Additionally, we set timelines, define selection criteria, and
+            ensure our approach targets diversity and inclusivity while
+            maintaining efficiency and cost-effectiveness.</p>
+        </div>
+        <div id="service3" class="service-item">
+          <h2>Searching</h2>
+          <p>We utilize both internal databases and external networks to find
+            the best-fit candidates. This includes job portals, social media
+            platforms, professional networks, and headhunting for specialized
+            roles.</p>
+          <p>Advanced search techniques and AI tools help us identify passive
+            candidates who may not be actively seeking new opportunities but
+            match your ideal profile.</p>
+        </div>
+        <div id="service4" class="service-item">
+          <h2>Screening</h2>
+          <p>Our team meticulously reviews applications and CVs to shortlist
+            candidates who best meet the job criteria. Screening involves
+            evaluating skills, experience, cultural fit, and potential for
+            growth within your organization.</p>
+          <p>We also conduct preliminary assessments, reference checks, and
+            aptitude tests where applicable to ensure only the most suitable
+            candidates progress to the interview stage.</p>
+        </div>
+        <div id="service5" class="service-item">
+          <h2>Interviewing and Selection</h2>
+          <p>We manage structured interviews for shortlisted candidates,
+            assessing technical, behavioral, and situational competencies. Our
+            process ensures that every candidate is evaluated fairly and
+            thoroughly.</p>
+          <p>Post-interview, we provide detailed candidate assessments,
+            recommendations, and help decision-makers make informed selection
+            choices that align with organizational objectives.</p>
+        </div>
+        <div id="service6" class="service-item">
+          <h2>Job Offering and Onboarding Phase</h2>
+          <p>We handle the entire offer process, from issuing offer letters to
+            negotiating terms if required. Once accepted, we guide the
+            onboarding process to ensure a smooth transition into your
+            organization.</p>
+          <p>Our onboarding support includes orientation schedules, necessary
+            documentation, training plans, and follow-ups until the candidate
+            successfully starts, ensuring maximum engagement and retention.</p>
+        </div>
+        <div id="service7" class="service-item">
+          <h2>Evaluation Phase</h2>
+          <p>After integration, we evaluate the effectiveness of the recruitment
+            process and client satisfaction. Feedback is gathered from both the
+            organization and the candidate to assess the success of
+            placements.</p>
+          <p>This phase also includes recommendations for process improvements,
+            performance monitoring of new hires, and strategies for future
+            hiring to continually enhance recruitment efficiency.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section text-white mt-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <img src="images/logo.png" alt="Logo"
+              class="mb-3 footer-logo img-fluid">
+            <p class="footer-about">Founded in 2025 by Shivani Singh and Aarju
+              Singh, Suhani Consultancy is dedicated to providing top-tier
+              recruitment and staffing solutions. With industry expertise and a
+              commitment to excellence, we help businesses find the right talent
+              across various sectors.</p>
+          </div>
+          <div class="col-6 col-md-2">
+            <h5 class="footer-heading">Links</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="currentOpening.html">Current Opening</a></li>
+              <li><a href="industries.html">Industries</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-3">
+            <h5 class="footer-heading">Services</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#">HR Consultancy</a></li>
+              <li><a href="#">Recruitment</a></li>
+              <li><a href="#">Manpower Solutions</a></li>
+              <li><a href="#">Training & Development</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-3">
+            <h5 class="footer-heading">Connect with Us</h5>
+            <p><i class="fas fa-phone me-2"></i>+91 9327438334</p>
+            <p><i class="fas fa-phone me-2"></i>+123-456-7890</p>
+            <p><i
+                class="fas fa-envelope me-2"></i>suhaniconsultancy@gmail.com</p>
+            <div class="social-icons mt-3 d-flex gap-3">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/suhani_consultancy?igsh=MXgzM2F4Z3B0djdtcw=="><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/suhani-consultancy-088532383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-center mt-4">
+        <p class="mb-0">&copy; 2025 Suhani Consultancy | All Rights Reserved |
+          Designed by <b>Eucoders Technologies Pvt. Ltd.</b></p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".custom-navbar");
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+    </script>
+    <script>
+  function scrollToService(serviceId) {
+    const element = document.getElementById(serviceId);
+    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+</script>
+
+  </body>
+</html>
